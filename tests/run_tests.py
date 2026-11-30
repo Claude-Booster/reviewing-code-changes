@@ -12,6 +12,17 @@ FIX = ROOT / "tests" / "fixtures"
 SCRIPT = ROOT / "scripts" / "diff_triage.py"
 sys.dont_write_bytecode = True
 
+# Hardening files are repository tooling, not part of the skill (see the submission set).
+REPO_INFRA = {".git", ".githooks", ".github", ".gitignore", "CLAUDE.md"}
+
+
+def own_files():
+    """Yield the skill's own files: everything except the top-level repository tooling."""
+    for p in ROOT.rglob("*"):
+        if p.relative_to(ROOT).parts[0] not in REPO_INFRA:
+            yield p
+
+
 EXPECTED_TOOLS = ["Read", "Grep", "Glob"]
 FORBIDDEN = [
     "cu" + "rl | " + "sh", "cu" + "rl | " + "bash", "." + "env", "mcp" + ".json",
@@ -280,7 +291,7 @@ class SkillStructure(unittest.TestCase):
         self.assertIn("ACME contributors", lic)
 
     def test_no_forbidden_strings_or_hidden_chars(self):
-        for f in ROOT.rglob("*"):
+        for f in own_files():
             if not f.is_file() or "__pycache__" in f.parts or f.suffix == ".yaml":
                 continue
             if f.name in {"run_tests.py", "LICENSE", "nonutf8.diff"}:
@@ -297,7 +308,7 @@ class SkillStructure(unittest.TestCase):
 
     def test_no_absolute_paths(self):
         pat = re.compile(r"[A-Za-z]:\\\\?Users|/Users/|/home/")
-        for f in ROOT.rglob("*"):
+        for f in own_files():
             if f.is_file() and f.suffix in {".md", ".py", ".json", ".svg"} and f.name != "run_tests.py":
                 self.assertIsNone(pat.search(f.read_text(encoding="utf-8")), str(f))
 
