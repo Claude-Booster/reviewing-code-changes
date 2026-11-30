@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="t d">
+  <title id="t">Scorecard</title>
+  <desc id="d">Test and scan results</desc>
+  <rect width="900" height="200" fill="#14202b"/>
+  <g font-family="Verdana, sans-serif" fill="#f4efe6">
+    <text x="40" y="50" font-size="20">Scorecard (measured)</text>
+    <text x="40" y="110" font-size="40" fill="#f2a900">37</text>
+    <text x="40" y="140" font-size="14">unit tests passing</text>
+    <text x="300" y="110" font-size="40" fill="#f2a900">6</text>
+    <text x="300" y="140" font-size="14">eval scenarios</text>
+    <text x="520" y="110" font-size="40" fill="#f2a900">0 / 100</text>
+    <text x="520" y="140" font-size="14">SkillSpector static risk</text>
+    <text x="740" y="110" font-size="40" fill="#f2a900">3 / 3</text>
+    <text x="740" y="140" font-size="14">tools, read-only</text>
+  </g>
+</svg>

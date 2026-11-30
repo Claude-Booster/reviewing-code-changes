@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="t d">
+  <title id="t">Reviewing Code Changes</title>
+  <desc id="d">Banner: a diff is reviewed into severity-ranked comments</desc>
+  <rect width="900" height="220" fill="#14202b"/>
+  <rect x="0" y="0" width="12" height="220" fill="#f2a900"/>
+  <text x="48" y="86" font-family="Georgia, serif" font-size="44" fill="#f4efe6">Reviewing Code Changes</text>
+  <text x="48" y="124" font-family="Verdana, sans-serif" font-size="17" fill="#b9c6d2">One senior-engineer review pass for every diff. Read-only.</text>
+  <text x="48" y="172" font-family="Consolas, monospace" font-size="14" fill="#f2a900">#engineering #agent-skills #secure-by-default #reasoning</text>
+  <g font-family="Consolas, monospace" font-size="15">
+    <rect x="640" y="40" width="220" height="30" rx="4" fill="#7a1f2b"/>
+    <text x="654" y="61" fill="#fbe9e9">BLOCKER  sql concat</text>
+    <rect x="640" y="80" width="220" height="30" rx="4" fill="#8a5a12"/>
+    <text x="654" y="101" fill="#fdf1dc">MAJOR    no tests</text>
+    <rect x="640" y="120" width="220" height="30" rx="4" fill="#2f5d73"/>
+    <text x="654" y="141" fill="#e3f1f7">MINOR    debug print</text>
+    <rect x="640" y="160" width="220" height="30" rx="4" fill="#3b4a56"/>
+    <text x="654" y="181" fill="#dfe6ec">NIT      todo marker</text>
+  </g>
+</svg>

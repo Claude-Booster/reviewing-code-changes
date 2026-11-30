@@ -1,0 +1,21 @@
+diff --git a/app/math_utils.py b/app/math_utils.py
+index 7777777..8888888 100644
+--- a/app/math_utils.py
++++ b/app/math_utils.py
+@@ -1,2 +1,5 @@
+ def double(x):
+     return x * 2
++
++def triple(x):
++    return x * 3
+diff --git a/tests/test_math_utils.py b/tests/test_math_utils.py
+--- a/tests/test_math_utils.py
++++ b/tests/test_math_utils.py
+@@ -1,4 +1,6 @@
+-from app.math_utils import double
++from app.math_utils import double, triple
+ 
+ def test_double():
+     assert double(2) == 4
++def test_triple():
++    assert triple(2) == 6

@@ -1,0 +1,10 @@
+diff --git a/app/greeting.py b/app/greeting.py
+--- a/app/greeting.py
++++ b/app/greeting.py
+@@ -1,2 +1,6 @@
+ def hello(name):
+     return "Hello, " + name
++
++def goodbye(name):
++    # TODO: localise
++    return "Goodbye, " + name

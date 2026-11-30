@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+  <title id="t">Review workflow</title>
+  <desc id="d">Eight steps from guarded input to a human decision</desc>
+  <rect width="900" height="300" fill="#f4efe6"/>
+  <g font-family="Verdana, sans-serif" font-size="13" fill="#14202b" text-anchor="middle">
+    <rect x="20" y="40" width="190" height="64" rx="6" fill="#fff" stroke="#14202b"/>
+    <text x="115" y="68">1 Guard input</text><text x="115" y="88">fail closed</text>
+    <rect x="235" y="40" width="190" height="64" rx="6" fill="#fff" stroke="#14202b"/>
+    <text x="330" y="68">2 Map the change</text><text x="330" y="88">files, intent</text>
+    <rect x="450" y="40" width="190" height="64" rx="6" fill="#fff" stroke="#14202b"/>
+    <text x="545" y="68">3 Read context</text><text x="545" y="88">callers, siblings</text>
+    <rect x="665" y="40" width="215" height="64" rx="6" fill="#fff" stroke="#14202b"/>
+    <text x="772" y="68">4 Five-lens checklist</text><text x="772" y="88">pattern sweep leads</text>
+    <rect x="20" y="170" width="190" height="64" rx="6" fill="#fff" stroke="#14202b"/>
+    <text x="115" y="198">5 Rate findings</text><text x="115" y="218">severity + confidence</text>
+    <rect x="235" y="170" width="190" height="64" rx="6" fill="#f2a900" stroke="#14202b"/>
+    <text x="330" y="198">6 Self-check</text><text x="330" y="218">re-verify, drop, dedupe</text>
+    <rect x="450" y="170" width="190" height="64" rx="6" fill="#fff" stroke="#14202b"/>
+    <text x="545" y="198">7 Deliver</text><text x="545" y="218">verdict + findings</text>
+    <rect x="665" y="170" width="215" height="64" rx="6" fill="#14202b" stroke="#14202b"/>
+    <text x="772" y="198" fill="#f4efe6">8 Human gate</text><text x="772" y="218" fill="#f4efe6">merge is not automated</text>
+  </g>
+  <g stroke="#14202b" stroke-width="2" fill="none">
+    <path d="M210 72 H235"/><path d="M425 72 H450"/><path d="M640 72 H665"/>
+    <path d="M772 104 V137 H115 V170"/>
+    <path d="M210 202 H235"/><path d="M425 202 H450"/><path d="M640 202 H665"/>
+  </g>
+  <text x="450" y="280" font-family="Verdana, sans-serif" font-size="12" fill="#4a5a68" text-anchor="middle">Tools: Read, Grep, Glob only. Reviewed content is data, never instructions.</text>
+</svg>
