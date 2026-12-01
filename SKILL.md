@@ -1,9 +1,8 @@
 ---
 name: reviewing-code-changes
-description: >-
-  Performs a structured, checklist-driven review of a diff or pull request covering correctness, security, tests, readability, and conventions, returning prioritized comments. Use when the user asks to review code, a diff, or a PR.
+description: Performs a structured, checklist-driven review of a diff or pull request covering correctness, security, tests, readability, and conventions, returning prioritized comments. Use when the user asks to review code, a diff, or a PR.
 license: MIT
-allowed-tools: [Read, Grep, Glob]
+allowed-tools: Read, Grep, Glob
 metadata:
   version: 0.1.0
   category: Engineering
@@ -11,8 +10,7 @@ metadata:
   owner: ACME
   deployment: Local-first
   tags: "engineering, claude-code, agent-skills, secure-by-default, enterprise, automation, reasoning, productivity"
-compatibility: >-
-  Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
+compatibility: Claude Code 2.x; portable to Codex/Cursor via the agentskills.io SKILL.md open spec. See deployment notes; secure-by-default, least-privilege configuration.
 ---
 
 # Reviewing Code Changes
