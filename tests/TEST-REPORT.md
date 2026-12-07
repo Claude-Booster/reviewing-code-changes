@@ -14,7 +14,7 @@ Date: 2026-11-28. Command: `python -B tests/run_tests.py` (Python 3.14, stdlib u
 The vulnerable and hostile sample diffs are built in memory at test time; none is committed. LLM-reasoning behaviour is covered by the worked-example checklist test and the expectations in `tests/eval.json`, which were not executed against a live model.
 
 ## SkillSpector scan
-SkillSpector 2.13.8, static and LLM stages (claude_cli provider), run alone on the release tree of this repository: analysis complete, 0 findings, risk 0 (SAFE), no baseline. This is a self-run scan, not an NVIDIA review or certification.
+SkillSpector 2.13.9, static and LLM stages (claude_cli provider), run alone on the release tree: 0 findings, risk 0, no baseline; LLM stage 4 of 4 calls succeeded; analysis partial (22 of 23 files fully inspected; one static analyzer hit a parse limit on tests/run_tests.py). Self-run scan, not an NVIDIA review or certification.
 
 ## Open risks
 - The skill's value depends on model judgement; eval.json needs a live-model run.
