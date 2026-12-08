@@ -46,7 +46,7 @@ Input (the `SAMPLE_DIFF` constant in `tests/run_tests.py`, built in memory at te
 - Secrets found in diffs are masked in output.
 - The optional helper is stdlib only, read-only, takes one fixed argument, and keeps all regexes in data.
 - Human gate: verdicts are advisory; merge and approval stay with people.
-- SkillSpector static scan (measured): 0 findings, risk 0 (SAFE), no baseline. The LLM stage is reported separately by the coordinator.
+- SkillSpector 2.13.9, static and LLM stages (claude_cli provider), run alone on the release tree: 0 findings, risk 0, no baseline; LLM stage 4 of 4 calls succeeded; analysis partial (22 of 23 files fully inspected; one static analyzer hit a parse limit on tests/run_tests.py). Self-run scan, not an NVIDIA review or certification.
 
 ## Composability
 - `generating-test-suites`: turns the tests findings into real test cases.
