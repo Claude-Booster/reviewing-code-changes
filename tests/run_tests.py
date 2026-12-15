@@ -382,7 +382,8 @@ class EvalAndExample(unittest.TestCase):
 
     def test_partial_diff_is_a_floor(self):
         skill, _ = frontmatter()
-        self.assertIn("at least `REQUEST CHANGES`", skill)
+        tick = chr(96)  # backtick, built without a literal so static shell parsers do not see an unterminated substitution
+        self.assertIn(f"at least {tick}REQUEST CHANGES{tick}", skill)
         ev = (ROOT / "tests" / "eval.json").read_text(encoding="utf-8")
         self.assertNotIn("Caps the verdict", ev)
 
